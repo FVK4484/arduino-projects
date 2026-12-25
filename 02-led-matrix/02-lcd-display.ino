@@ -31,7 +31,7 @@ void setup() {
   lcd.write(byte(0));
 
   lcd.setCursor(0, 1);               // Column 0, Row 1 (bottom line)
-  lcd.print("Arduino UNO R4 WiFi");  // Second line message
+  lcd.print("UNO R4 WiFi");  // Second line message
 }
 
 void loop() {
