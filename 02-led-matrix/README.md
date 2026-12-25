@@ -1,16 +1,19 @@
-# 02 - External Display / Panel (I2C)
+# 02 - 16x2 I2C LCD Display
 
-Displays text or patterns on an external 4-pin I2C display connected to the Arduino UNO R4 WiFi.
+Displays scrolling text and a custom heart character on an external 16x2 I2C LCD connected to the Arduino UNO R4 WiFi.
 
 ## Components
 * 1x Arduino UNO R4 WiFi
-* 1x External 4-pin display (I2C)
+* 1x 16x2 I2C LCD display (4-pin)
 * 4x Male-to-female jumper wires
+
+## Required Library
+* **LiquidCrystal I2C** by Frank de Brabander (install via Arduino IDE Library Manager).
 
 ## Wiring
 * **GND** → **GND** on Arduino
 * **VCC** → **5V** on Arduino
-* **SDA** → **A4** 
-* **SCL** → **A5** 
+* **SDA** → **A4** (or **SDA**)
+* **SCL** → **A5** (or **SCL**)
 
-*(Note: Always double-check the pin order printed on the back of your specific display before connecting power.)*
+*(Note: Most I2C LCD modules use address `0x27`. If no text appears, try changing it to `0x3F` in the code and adjust the blue potentiometer on the back for contrast.)*
