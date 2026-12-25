@@ -24,6 +24,7 @@ byte heart[8] = {
 void setup() {
   lcd.init();       // Initialize the LCD
   lcd.backlight();  // Turn on the backlight
+  lcd.createChar(0, heart);   // Store the heart in the slot 0
 
   lcd.setCursor(0, 0);               // Column 0, Row 0 (top line)
   lcd.print("Hello World! ");         // Message to scroll
