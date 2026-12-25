@@ -2,8 +2,9 @@
 // Board: Arduino UNO R4 WiFi
 // Wiring: GND->GND, VCC->5V, SDA->A4 (or SDA), SCL->A5 (or SCL)
 // Required library: LiquidCrystal I2C (by Frank de Brabander)
+// Note: Low-cost 16x2 LCD panels may show slight ghosting while scrolling due to slow liquid crystal refresh rate.
 
-#include <Wire.h>
+#include <Wire.h>               // I2C communication (optional here as LiquidCrystal_I2C includes it internally)
 #include <LiquidCrystal_I2C.h>
 
 // Most I2C LCDs use address 0x27 (if it doesn't show text, try 0x3F)
@@ -23,5 +24,5 @@ void setup() {
 void loop() {
   // Scroll the entire display one position to the left
   lcd.scrollDisplayLeft();
-  delay(350);  // Speed in milliseconds (lower = faster, higher = slower)
+  delay(600);  // Increase delay (e.g., 600-800 ms) to reduce ghosting; lower = faster scroll
 }
