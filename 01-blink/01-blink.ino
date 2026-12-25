@@ -1,0 +1,16 @@
+// 01-blink: External LED blink test
+// Board: Arduino UNO R4 WiFi (uses external LED on pin 13 with a 220-ohm resistor)
+
+const int LED_PIN = 13;
+
+void setup() {
+  // Initialize pin 13 as an output
+  pinMode(LED_PIN, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(LED_PIN, HIGH);  // Turn the LED on
+  delay(1000);                  // Wait for 1 second
+  digitalWrite(LED_PIN, LOW);   // Turn the LED off
+  delay(1000);                  // Wait for 1 second
+}
